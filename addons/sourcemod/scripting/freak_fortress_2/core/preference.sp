@@ -1,7 +1,7 @@
 #pragma semicolon 1
 #pragma newdecls required
 
-#define FILE_DIFF		"data/freak_fortress_2/modifiers.cfg"
+#define FILE_DIFF		"configs/freak_fortress_2/modifiers.cfg"	// skial: with the boss configs (data/ upstream)
 
 static ConfigMap Difficulties;
 static int BossOverride = -1;

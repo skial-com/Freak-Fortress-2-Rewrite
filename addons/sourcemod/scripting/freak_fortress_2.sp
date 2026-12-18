@@ -32,7 +32,7 @@ public Extension __ext_ff2r_hooks =
 #define PLUGIN_VERSION_FULL	"Rewrite " ... PLUGIN_VERSION ... "." ... PLUGIN_VERSION_REVISION
 #define IS_MAIN_FF2
 
-#define FILE_CHARACTERS	"data/freak_fortress_2/characters.cfg"
+#define FILE_CHARACTERS	"configs/freak_fortress_2/characters.cfg"	// skial: with the boss configs (data/ upstream)
 #define FOLDER_CONFIGS	"configs/freak_fortress_2"
 
 #define GITHUB_URL	"github.com/Batfoxkid/Freak-Fortress-2-Rewrite"

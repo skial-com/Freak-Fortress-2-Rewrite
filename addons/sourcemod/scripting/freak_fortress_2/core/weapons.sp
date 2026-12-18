@@ -836,7 +836,7 @@ bool Weapons_ConfigsExecuted(bool force = false)
 
 				if(val.tag == KeyValType_Section && val.cfg)
 				{
-					FormatEx(buffer, sizeof(buffer), "data/freak_fortress_2/%s.cfg", key);
+					FormatEx(buffer, sizeof(buffer), "configs/freak_fortress_2/%s.cfg", key);	// skial: a loadout (weapons_rewrite) with the boss configs (data/ upstream)
 					ConfigMap loadout = new ConfigMap(buffer);
 					if(loadout)
 					{
